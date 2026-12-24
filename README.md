@@ -1,40 +1,44 @@
-# Leveraged buyout: two worked cases
+# Leveraged buyout model
 
-What does an equity investor earn when a company is bought mostly with debt? Two separate cases, one as a workbook and one as a written report.
+What does an equity investor earn when a company is bought mostly with debt, and can the company really pay that debt back? An Excel model with three cases, built from formulas.
 
-| | [LBO_Model.xlsx](LBO_Model.xlsx) | [Lbo_Model.pdf](Lbo_Model.pdf) |
-|---|---|---|
-| Company | Generic | Apple, as a thought experiment: far too large for a real buyout |
-| Purchase price | $1,000M | $3,000B, plus $10B of fees |
-| Equity / debt | 40% / 60% | about 50% / 50% |
-| Interest rate | 8% | 5% |
-| Revenue growth | 10% a year | 4% a year |
-| EBITDA margin | 20% | 32% |
-| Entry / exit multiple of EBITDA | 25x / 10x | 23.4x / 20x |
-| Debt after five years | $100M of $600M | $500B of $1,500B |
-| Equity at exit | $485.6M on $400M | $2,494B on $1,510B |
-| Multiple of money | 1.21x | 1.65x |
-| Internal rate of return | 4.0% | about 10.5% |
+| | Generic | Apple | Financeable |
+|---|---|---|---|
+| Purchase price | $1,000M | $3,000B | $400M |
+| Price / debt, times EBITDA | 25.0x / 15.0x | 23.4x / 11.7x | 10.0x / 5.0x |
+| Interest cover in year 1 | 0.8x | 1.7x | 2.5x |
+| Can the cash flow pay the planned repayments? | **no** | **no** | yes |
+| Return a year, repayments as planned | 4.0% | 10.6% | 15.9% |
+| Return a year, debt repaid from cash flow | all equity lost | 2.5% | 18.1% |
 
-**What the cases show.** In both, the company is sold at a lower multiple than it was bought for, so growth and debt repayment have to earn the return. In the generic case that is hardly enough.
+**The result.** The first two deals earn their return only on paper: their fixed repayments are larger than what the companies earn. If debt falls only by the cash that is really left over, the generic deal wipes out its owners and Apple returns 2.5% a year. The third case, at ten times EBITDA and half debt, carries itself.
 
-## The workbook
+Apple is a thought experiment, far too large for a real buyout.
+
+## Using it
+
+Open [LBO_Model.xlsx](LBO_Model.xlsx). On the sheet Inputs, the yellow cell chooses the case, and every blue number can be changed.
 
 | Sheet | Content |
 |---|---|
-| Inputs | Price, capital structure, interest, growth, margin, exit |
+| Inputs | Assumptions of the three cases, with their origin |
 | Sources & Uses | Where the money comes from and goes to |
-| Financials | Revenue and EBITDA for five years |
-| Debt Schedule | Opening debt, interest, repayment, closing debt |
-| Exit Analysis | Value at exit and the cash flows for the IRR |
-| Charts | Revenue and EBITDA, debt, equity value |
+| Financials | Revenue, EBITDA and cash flow for five years |
+| Debt Schedule | Fixed repayment, and repayment from cash flow |
+| Exit Analysis | Value at the exit, multiple, rate of return, where the gain comes from |
+| Sensitivity | By exit multiple, year of the exit and growth |
+| Case Comparison | All three cases, calculated a second time |
+| Charts, Checks | Four charts; eleven checks of the model against itself |
 
-The workbook stores calculated values, not formulas: changing an input does not change the results.
+## Report
+
+[Lbo_Model.pdf](Lbo_Model.pdf) describes the Apple case with fixed repayments. The model reproduces its result ($2,494B at the exit, 1.65x). The report does not test whether the cash flow can pay the debt, and its sensitivity table prints $2,550B where its base case gives $2,494B.
 
 ## Simplifications
 
-- Debt is repaid by the same amount every year, whether or not the cash flow would allow it.
-- Taxes, capital expenditure and working capital are assumptions in the report and are left out of the workbook.
-- No dividends, no refinancing, no fees at exit.
+- Interest is charged on the opening debt, which avoids circular formulas.
+- The generic case has no tax, capital expenditure or working capital, as in its first version. With them it would look worse.
+- Depreciation is not given in the report and is set equal to capital expenditure.
+- One class of debt, no dividends, no fees at the exit.
 
 An exercise in financial modeling, not investment advice.
