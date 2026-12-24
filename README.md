@@ -32,13 +32,13 @@ Open [LBO_Model.xlsx](LBO_Model.xlsx). On the sheet Inputs, the yellow cell choo
 
 ## Report
 
-[Lbo_Model.pdf](Lbo_Model.pdf) describes the Apple case with fixed repayments. The model reproduces its result ($2,494B at the exit, 1.65x). The report does not test whether the cash flow can pay the debt, and its sensitivity table prints $2,550B where its base case gives $2,494B.
+[Lbo_Model.pdf](Lbo_Model.pdf) works through the Apple case on three pages. The [first version](https://github.com/Jaskaraniit/Lbo-Model-/blob/841881e64f7f685042d8db5d012e7a8a0a56a4e6/Lbo_Model.pdf) of June 2025 did not test whether the cash flow can pay the debt, and concluded that the deal gives solid returns. The test changed that conclusion.
 
 ## Simplifications
 
 - Interest is charged on the opening debt, which avoids circular formulas.
 - The generic case has no tax, capital expenditure or working capital, as in its first version. With them it would look worse.
-- Depreciation is not given in the report and is set equal to capital expenditure.
+- Depreciation is set equal to capital expenditure; it only lowers the tax.
 - One class of debt, no dividends, no fees at the exit.
 
 An exercise in financial modeling, not investment advice.
